@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academia no Instituto Federal</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: white;
+      color: black;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: darkblue;
+      color: white;
+      padding: 15px 50px;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    header ul {
+      list-style: none;
+      display: flex;
+    }
+
+    header li {
+      margin: 0 15px;
+    }
+
+    header a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    header button {
+      background: blue;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    section.hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+      background: lightgray;
+    }
+
+    section.hero img {
+      width: 90%;
+      max-width: 1000px;
+      height: auto;
+      background: gray;
+      border-radius: 10px;
+    }
+
+    section.hero h2 {
+      margin-top: 20px;
+      font-size: 28px;
+      color: darkblue;
+    }
+
+    section.hero p {
+      margin: 10px 0;
+      font-size: 16px;
+    }
+
+    section.hero button {
+      background: black;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 40px;
+      background: white;
+    }
+
+    main section {
+      background: white;
+      border: 1px solid lightgray;
+      border-radius: 8px;
+      width: 220px;
+      text-align: center;
+      margin: 10px;
+      padding: 15px;
+      transition: transform 0.2s;
+    }
+
+    main section:hover {
+      transform: scale(1.05);
+    }
+
+    main section img {
+      width: 100%;
+      height: 150px;
+      background: gray;
+      border-radius: 5px;
+    }
+
+    main section h3 {
+      margin-top: 10px;
+      font-size: 18px;
+      color: darkblue;
+    }
+
+    main section p {
+      font-size: 14px;
+      margin: 5px 0;
+    }
+
+    main section button {
+      background: black;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      background: darkblue;
+      color: white;
+      padding: 20px 50px;
+    }
+
+    footer section {
+      width: 45%;
+    }
+
+    footer h4 {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    footer p {
+      font-size: 14px;
+    }
+
+    .form-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+      background: lightgray;
+    }
+
+    .form-container form {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      width: 400px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: darkblue;
+    }
+
+    .form-container label {
+      font-size: 16px;
+      margin-bottom: 10px;
+      display: block;
+      color: darkblue;
+    }
+
+    .form-container input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+
+    .form-container button {
+      background: black;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+      font-weight: bold;
+    }
+
+    .about-container {
+      padding: 40px;
+      background: lightgray;
+      text-align: center;
+    }
+
+    .about-container h2 {
+      font-size: 32px;
+      color: darkblue;
+      margin-bottom: 20px;
+    }
+
+    .about-container p {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .about-container ul {
+      list-style: none;
+      font-size: 16px;
+    }
+
+    .about-container ul li {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Academia no Instituto Federal</h1>
+    <ul>
+      <li><a href="#home">Início</a></li>
+      <li><a href="#form">Inscrição</a></li>
+      <li><a href="#sobre">Sobre a Academia</a></li>
+    </ul>
+    <button>Inscreva-se</button>
+  </header>
+
+  <section id="home" class="hero">
+    <img src="C:\Users\aluno\Documents\flexbox\img\banner.jpg" alt="Banner da academia no Instituto Federal">
+    <h2>Supere seus limites!</h2>
+    <p>Força, foco e disciplina para transformar seu corpo e sua mente dentro do Instituto Federal.</p>
+    <button>Comece Agora</button>
+  </section>
+
+  <main>
+    <section>
+      <img src="C:\Users\aluno\Documents\flexbox\img\musculaçao.jpg" alt="Área de musculação">
+      <h3>Musculação</h3>
+      <p>Equipamentos modernos e ambiente climatizado.</p>
+      <button>Saiba Mais</button>
+    </section>
+
+    <section>
+      <img src="C:\Users\aluno\Documents\flexbox\img\funcional.jpg" alt="Treino funcional">
+      <h3>Treino Funcional</h3>
+      <p>Desenvolva força e resistência com treinos variados.</p>
+      <button>Saiba Mais</button>
+    </section>
+
+    <section>
+      <img src="C:\Users\aluno\Documents\flexbox\img\funcional.jpg" alt="Aulas coletivas">
+      <h3>Aulas Coletivas</h3>
+      <p>Movimente-se com ritmo e energia nas aulas em grupo.</p>
+      <button>Saiba Mais</button>
+    </section>
+
+    <section>
+      <img src="C:\Users\aluno\Documents\flexbox\img\personal.jpg" alt="Personal trainer">
+      <h3>Personal Trainer</h3>
+      <p>Acompanhamento profissional e resultados garantidos.</p>
+      <button>Saiba Mais</button>
+    </section>
+  </main>
+
+  <section id="form" class="form-container">
+    <form action="#" method="POST">
+      <h2>Formulário de Inscrição</h2>
+
+      <label for="nome">Nome Completo:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="telefone">Telefone:</label>
+      <input type="text" id="telefone" name="telefone" required>
+
+      <button type="submit">Enviar Inscrição</button>
+    </form>
+  </section>
+
+  <section id="sobre" class="about-container">
+    <h2>Sobre a Academia</h2>
+    <p>Bem-vindo à Academia do Instituto Federal, um espaço dedicado ao desenvolvimento físico e mental dos nossos alunos e colaboradores.</p>
+    
+    <h3>Nossa Missão</h3>
+    <p>Oferecer um ambiente acolhedor e eficiente para o desenvolvimento físico, esportivo e de saúde de nossos alunos, com equipamentos modernos e profissionais qualificados.</p>
+
+    <h3>Visão</h3>
+    <p>Ser referência em qualidade de ensino e treinamento, promovendo a saúde e o bem-estar da comunidade acadêmica.</p>
+
+    <h3>Valores</h3>
+    <ul>
+      <li>Comprometimento com a saúde e bem-estar.</li>
+      <li>Respeito à diversidade.</li>
+      <li>Promoção da disciplina e motivação.</li>
+      <li>Excelência no atendimento e nos serviços oferecidos.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <section>
+      <h4>Contato</h4>
+      <p>Endereço: Instituto Federal - Bloco Esportivo</p>
+      <p>Telefone: 67 99639-4785</p>
+      <p>Email: academia@if.edu.br</p>
+    </section>
+
+    <section>
+      <h4>Redes Sociais</h4>
+      <p>Instagram: @academiaif</p>
+      <p>Facebook: /academiaif</p>
+      <p>WhatsApp: 67 99639-4785</p>
+    </section>
+  </footer>
+
+</body>
+</html>
